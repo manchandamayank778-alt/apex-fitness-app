@@ -1,0 +1,10 @@
+{
+  "description": "This premium fitness app offers personalized workout and diet plans, activity tracking, and AI coaching for users aged 16-35, promoting a healthy lifestyle.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
