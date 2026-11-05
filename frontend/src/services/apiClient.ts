@@ -1,4 +1,16 @@
 /**
+ * API client configuration and utility helpers.
+ */
+export const API_BASE_URL: string =
+  import.meta.env.VITE_API_BASE_URL ||
+  import.meta.env.VITE_API_URL ||
+  "https://apex-fitness-app.onrender.com/api";
+
+export const BACKEND_URL: string =
+  import.meta.env.VITE_BACKEND_URL ||
+  "https://apex-fitness-app.onrender.com";
+
+/**
  * Simulates asynchronous API requests with configurable delay and localStorage caching.
  * Ready for drop-in replacement with Axios/Fetch when connecting to real backend API routes.
  */
