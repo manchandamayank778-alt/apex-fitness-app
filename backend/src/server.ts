@@ -5,10 +5,19 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = Number(process.env.PORT) || 5000;
 
 app.use(cors({ origin: process.env.CLIENT_URL || "*" }));
 app.use(express.json());
+
+// Root endpoint
+app.get("/", (_req, res) => {
+  res.json({
+    status: "ok",
+    service: "Apex Fitness Backend API",
+    version: "1.0.0",
+  });
+});
 
 // Health check endpoint
 app.get("/api/health", (_req, res) => {
@@ -35,8 +44,8 @@ app.get("/api", (_req, res) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`🚀 Apex Fitness API running at http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`🚀 Apex Fitness API running on port ${PORT}`);
 });
 
 export default app;

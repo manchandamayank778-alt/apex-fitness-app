@@ -5,6 +5,7 @@ export const initialUserProfile: UserProfile = {
   id: "u_apex_01",
   name: "Mayank",
   email: "Mayank24@gmail.com",
+  avatarUrl: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
   isPremium: true,
   fitnessScore: 847,
   fitnessScoreMonthlyChange: 24,
